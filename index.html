@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>PureBrush</title>
+
+<!-- ═══════════════════════════════════════════
+EXTERNAL DEPENDENCIES
+════════════════════════════════════════════ -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+
+<!-- ═══════════════════════════════════════════
+LOCAL STYLESHEET
+════════════════════════════════════════════ -->
+
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+NAVIGATION
+════════════════════════════════════════════ -->
+
+<header style="position:sticky;top:0;z-index:100;background:var(--white);">
+<nav>
+<div class="nav-logo">PureBrush</div>
+<ul class="nav-links">
+<li><a href="#">Categories</a></li>
+<li><a href="#">Benefits</a></li>
+<li><a href="#">Best Sellers</a></li>
+</ul>
+<button class="nav-cta">Shop Now</button>
+<button class="nav-hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+<i class="fa fa-bars"></i>
+</button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+<a href="#">Categories</a>
+<a href="#">Benefits</a>
+<a href="#">Best Sellers</a>
+<a href="#">Shop Now</a>
+</div>
+</header>
+
+<!-- ════════════════════════════════════════════
+HERO SECTION
+════════════════════════════════════════════ -->
+
+<section class="hero-section">
+<div class="hero-text">
+<h1>Love Your Smile.</h1>
+<p>It's a confidence booster. Our easy-to-use applicator <br> ensures even coverage, making it perfect for daily use.</p>
+<button class="btn-teal">Shop Now</button>
+</div>
+</section>
+
+<!-- ════════════════════════════════════════════
+PRESS / AS SEEN IN STRIP
+════════════════════════════════════════════ -->
+<section class="press-strip">
+<div class="press-grid">
+
+<!-- FORTUNE -->
+<div class="press-item">
+<div class="press-logo">
+<img src="images/fortune.png.png" alt="Fortune" style="max-height:36px;width:auto;object-fit:contain">
+</div>
+<p>"It effectively fights cavities, reduces plaque, and promotes overall oral health."</p>
+</div>
+
+<!-- REAL SIMPLE -->
+<div class="press-item">
+<div class="press-logo">
+<img src="images/real-simple.png.png" alt="Real Simple" style="max-height:36px;width:auto;object-fit:contain">
+</div>
+<p>"Trusted by healthcare professionals, PureBrush is a reliable choice for daily care."</p>
+</div>
+
+<!-- APARTMENT THERAPY -->
+<div class="press-item">
+<div class="press-logo">
+<img src="images/apartment-therapy.png.png" alt="Apartment Therapy" style="max-height:36px;width:auto;object-fit:contain">
+</div>
+<p>"At our store, PureBrush's toothpaste has consistently been a top-selling product."</p>
+</div>
+
+<!-- DOMINO -->
+<div class="press-item">
+<div class="press-logo">
+<img src="images/domino.png.png" alt="Domino" style="max-height:36px;width:auto;object-fit:contain">
+</div>
+<p>"It complements our commitment to high-quality, natural products."</p>
+</div>
+
+<!-- AD (ARCHITECTURAL DIGEST) -->
+<div class="press-item">
+<div class="press-logo">
+<img src="images/AD.png.png" alt="AD" style="max-height:36px;width:auto;object-fit:contain">
+</div>
+<p>"It's a product we recommend to consumers seeking a reliable toothbrushes."</p>
+</div>
+
+</div>
+</section>
+
+<!-- ════════════════════════════════════════════
+BENEFIT 1 — IMPROVED ORAL HEALTH
+════════════════════════════════════════════ -->
+
+<section class="benefit-section">
+<div class="benefit-img">
+<img src="images/Rectangle 9.png" alt="Improved oral health" class="img-benefit"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-benefit">
+<i class="fa fa-image"></i>
+<strong>images/Rectangle 9.png</strong>
+<span>800 × 680 px</span>
+</div>
+</div>
+<div class="benefit-content">
+<span class="section-label">Health</span>
+<h2>Improved Oral Health</h2>
+<p>Maintain good oral hygiene by promoting fresh cleaning, combatting bacteria, and keeping all gums healthy.</p>
+<a href="#" class="btn-teal">Shop Now</a>
+</div>
+</section>
+
+<!-- ════════════════════════════════════════════
+BENEFIT 2 — ENHANCED APPEARANCE
+════════════════════════════════════════════ -->
+
+<section class="benefit-section img-right">
+<div class="benefit-content white-bg">
+<span class="section-label">Confidence</span>
+<h2>Enhanced Appearance</h2>
+<p>A whiter, more attractive smile can boost your confidence and leave a positive, lasting impression.</p>
+<a href="#" class="btn-teal">Shop Now</a>
+</div>
+<div class="benefit-img">
+<img src="images/Rectangle 12.png" alt="Enhanced appearance" class="img-benefit"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-benefit">
+<i class="fa fa-image"></i>
+<strong>images/Rectangle 12.png</strong>
+<span>800 × 680 px</span>
+</div>
+</div>
+</section>
+
+<!-- ════════════════════════════════════════════
+BENEFIT 3 — FRESH BREATH
+════════════════════════════════════════════ -->
+
+<section class="benefit-section">
+<div class="benefit-img">
+<img src="images/Rectangle 15.png" alt="Fresh breath" class="img-benefit"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-benefit">
+<i class="fa fa-image"></i>
+<strong>images/Rectangle 15.png</strong>
+<span>800 × 680 px</span>
+</div>
+</div>
+<div class="benefit-content">
+<span class="section-label">Freshness</span>
+<h2>Fresh Breath</h2>
+<p>Practice better, long-lasting freshness, contributing to an overall healthy oral hygiene routine.</p>
+<a href="#" class="btn-teal">Shop Now</a>
+</div>
+</section>
+
+<!-- ════════════════════════════════════════════
+TESTIMONIALS
+════════════════════════════════════════════ -->
+
+<section class="testimonials">
+<h2>What our clients say</h2>
+<div class="testimonials-grid">
+<div class="testi-card">
+<div class="testi-stars">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+<i class="fas fa-star"></i><i class="fas fa-star"></i>
+</div>
+<blockquote>"After just two weeks, my teeth are noticeably whiter."</blockquote>
+<div class="author">— Sarah Ann</div>
+</div>
+<div class="testi-card">
+<div class="testi-stars">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+<i class="fas fa-star"></i><i class="fas fa-star"></i>
+</div>
+<blockquote>"I've tried many toothbrushes over the years, but PureBrush stands out."</blockquote>
+<div class="author">— Jenny Hill</div>
+</div>
+<div class="testi-card">
+<div class="testi-stars">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+<i class="fas fa-star"></i><i class="fas fa-star"></i>
+</div>
+<blockquote>"I love that they're made from sustainable materials."</blockquote>
+<div class="author">— Amanda Chilton</div>
+</div>
+</div>
+</section>
+
+<!-- ════════════════════════════════════════════
+INSTAGRAM / FAMILY SECTION
+════════════════════════════════════════════ -->
+
+<section class="instagram">
+<h2>Be a part of the PureBrush family!</h2>
+<p class="sub">Our feed is filled with images to help you maintain a healthy, fresh and beautiful smile.</p>
+
+<div class="insta-grid">
+
+<div class="insta-cell">
+<img src="images/Rectangle 19.png" alt="Instagram 1"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-insta"><i class="fa fa-image"></i><span>insta-1.jpg</span></div>
+</div>
+<div class="insta-cell">
+<img src="images/Rectangle 20.png" alt="Instagram 2"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-insta"><i class="fa fa-image"></i><span>insta-2.jpg</span></div>
+</div>
+<div class="insta-cell">
+<img src="images/Rectangle 21.png" alt="Instagram 3"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-insta"><i class="fa fa-image"></i><span>insta-3.jpg</span></div>
+</div>
+<div class="insta-cell">
+<img src="images/Rectangle 22.png" alt="Instagram 4"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-insta"><i class="fa fa-image"></i><span>insta-4.jpg</span></div>
+</div>
+<div class="insta-cell">
+<img src="images/Rectangle 23.png" alt="Instagram 5"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-insta"><i class="fa fa-image"></i><span>insta-5.jpg</span></div>
+</div>
+<div class="insta-cell">
+<img src="images/Rectangle 24.png" alt="Instagram 6"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-insta"><i class="fa fa-image"></i><span>insta-6.jpg</span></div>
+</div>
+
+</div>
+
+<a href="#" class="follow-link">
+<i class="fab fa-instagram"></i> Join us on Instagram
+</a>
+</section>
+
+<!-- ════════════════════════════════════════════
+BEST SELLERS
+════════════════════════════════════════════ -->
+
+<section class="bestsellers">
+<h2>Explore our best-sellers</h2>
+<p class="sub">Each product is crafted with the finest materials and backed by our customers' trust. Explore from our top collection.</p>
+
+<div class="products-grid">
+
+
+<!-- PRODUCT 1 -->
+<div class="product-card">
+<div class="product-img">
+<img src="images/Rectangle 29.png" alt="PureClean Toothbrush"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-product"><i class="fa fa-image"></i><span>product-1.jpg</span></div>
+</div>
+<div class="product-info">
+<div class="product-header">
+<h4>PureClean Toothbrush</h4>
+<span class="price">$14</span>
+</div>
+<p>Naturally silky, soft bristles to help gently remove stains, plaque and bacteria.</p>
+<a href="#" class="btn-teal">Shop Now</a>
+</div>
+</div>
+
+<!-- PRODUCT 2 -->
+<div class="product-card">
+<div class="product-img">
+<img src="images/Rectangle 33.png" alt="Product Name"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-product"><i class="fa fa-image"></i><span>product-2.jpg</span></div>
+</div>
+<div class="product-info">
+<div class="product-header">
+<h4>Product Name</h4>
+<span class="price">$14</span>
+</div>
+<p>Short description of the product and some of the features of the website.</p>
+<a href="#" class="btn-teal">Shop Now</a>
+</div>
+</div>
+
+<!-- PRODUCT 3 -->
+<div class="product-card">
+<div class="product-img">
+<img src="images/Rectangle 36.png" alt="Product Name"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+<div class="ph ph-product"><i class="fa fa-image"></i><span>product-3.jpg</span></div>
+</div>
+<div class="product-info">
+<div class="product-header">
+<h4>Product Name</h4>
+<span class="price">$14</span>
+</div>
+<p>Short description of the product and some of the features of the website.</p>
+<a href="#" class="btn-teal">Shop Now</a>
+</div>
+</div>
+```
+
+</div><!-- /products-grid -->
+
+<div class="dot-nav">
+<span class="dot active"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+</div>
+</section>
+
+<!-- ════════════════════════════════════════════
+CTA BANNER
+════════════════════════════════════════════ -->
+
+
+
+<section class="banner-section">
+<div class="banner-text">
+<h2>Get Yours Today!</h2>
+<p>Discover a range of the finest oral-care products,<br> professionally crafted and backed by our customers' recommendations.</p>
+<a href="#" class="btn-teal">Buy now with 20% off!</a>
+</div>
+</div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+FOOTER
+════════════════════════════════════════════ -->
+
+<footer>
+<div class="footer-top">
+<div>
+<span class="footer-logo">PureBrush</span>
+<p class="footer-tagline">Your trusted partner for naturally clean, healthy, and beautiful smiles every day.</p>
+<ul class="footer-nav">
+<li><a href="#">Categories</a></li>
+<li><a href="#">Benefits</a></li>
+<li><a href="#">Best Sellers</a></li>
+<li><a href="#">About Us</a></li>
+</ul>
+</div>
+<div>
+<p class="newsletter-title">Newsletter</p>
+<p class="newsletter-sub">Subscribe for exclusive offers, tips and updates.</p>
+<div class="footer-email">
+<input type="email" placeholder="Enter your email"/>
+<button>Subscribe</button>
+</div>
+</div>
+</div>
+
+<div class="footer-bottom">
+<p>© 2024 PureBrush. All rights reserved.</p>
+<div class="footer-socials">
+<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+</div>
+</div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
